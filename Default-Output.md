@@ -1,0 +1,1 @@
+Whilst Zebra is fully customizable, it does come with a pre-built CSS file based on the default settings. This allows you to quickly get Zebra up and running in your project if you only require a basic BEM grid system.
