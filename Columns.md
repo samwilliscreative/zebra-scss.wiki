@@ -1,4 +1,3 @@
-### Columns
 There are a number of column classes that you can use;
 
 | Class                | Type                |
