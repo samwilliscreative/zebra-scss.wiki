@@ -1,3 +1,11 @@
-Zebra provides developers with an easy to use grid system based on the BEM methodology, that can be tailored to your projects needs through the built in SASS variables.
+Zebra is a CSS grid system based on the [BEM][bem] methodology, that can be customized through the modification of built in SASS variables. Zebra provides a varying number of CSS classes (depending on what [settings][settings] you choose) that allow you to quickly add rows and columns to your project.
 
-Whilst most grid systems come pre-built, Zebra offers users the ability to customize the majority of the output CSS, giving you more control over the grid and helping to reduce overall file size.
+Base columns follow a slightly simplified version of the BEM methodology, combining the properties of `.col` (a block) with it's size `--XofX` or `--auto` (modifiers). This keeps your DOM cleaner, as classes have been combined when possible.
+
+```css
+<div class="col--3of12">Zebra's simplified column classes</div>
+<div class="col col--9of12">Typical BEM usage</div>
+```
+
+[bem]: http://getbem.com/introduction
+[settings]: https://github.com/swillis93/zebra/wiki/Settings
