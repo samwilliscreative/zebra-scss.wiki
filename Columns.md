@@ -4,8 +4,8 @@ There are a number of column classes that you can use;
 |----------------------|---------------------|
 | `.col--XofX`         | block + modifier    |
 | `.col--auto`         | block + modifier    |
-| `.col--auto-left`    | modifier            |
-| `.col--auto-center`  | modifier            |
+| `.col--left`         | modifier            |
+| `.col--center`       | modifier            |
 | `.col--auto-right`   | modifier            |
 | `.col--offset-XofX`  | modifier            |
 | `.col--push-XofX`    | modifier            |
