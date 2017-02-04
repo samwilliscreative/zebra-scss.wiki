@@ -2,6 +2,10 @@ Current Version: 1.0.0
 
 | Version         | Release    |
 |-----------------|------------|
+| [2.0.0][v2.0.0] | 04/02/2017 |
+| [1.1.0][v1.1.0] | 03/02/2017 |
 | [1.0.0][v1.0.0] | 21/01/2017 |
 
+[v2.0.0]: https://github.com/swillis93/zebra/releases/tag/2.0.0
+[v1.1.0]: https://github.com/swillis93/zebra/releases/tag/1.1.0
 [v1.0.0]: https://github.com/swillis93/zebra/releases/tag/1.0.0
