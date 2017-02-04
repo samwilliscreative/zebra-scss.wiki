@@ -14,5 +14,5 @@ These settings variables are all stored within `/src/sass/_zebra-settings.scss`.
 | $enable-responsive | boolean | true                     | Enable the generation of responsive classes. |
 | $mobile-first      | boolean | false                    | Media queries will be built with a mobile first approach. |
 | $media-widths      | list    | 435, 500, 599, 768, 1024 | Each value represents a pixel width breakpoint. |
-| $media-width-names | list    | xs, s, m, l, xl;         | Each value represents the name of $media-width value of the same index. |
+| $media-width-names | list    | xs, s, m, l, xl;         | Each value represents the name of the $media-width value of the same index. |
 | $spacings          | list    | 10, 25   | Each value here is used for the padding and margin classes, if enabled. |
