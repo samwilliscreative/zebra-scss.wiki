@@ -12,9 +12,9 @@ There are a number of column classes that you can use;
 | `.col--pull-XofX`    | modifier            |
 | `.col--flex-col`     | modifier            |
 | `.col--flex-row`     | modifier            |
+| `.col--extend`       | modifier            |
 | `.col--extend-left`  | modifier            |
 | `.col--extend-right` | modifier            |
-| `.col--extend-both`  | modifier            |
 | `.col--align-top`    | modifier            |
 | `.col--align-middle` | modifier            |
 | `.col--align-bottom` | modifier            |
