@@ -1,5 +1,6 @@
 | Version         | Release    |
 |-----------------|------------|
+| [4.0.1][v4.0.1] | 13/02/2017 |
 | [4.0.0][v4.0.0] | 13/02/2017 |
 | [3.1.0][v3.1.0] | 10/02/2017 |
 | [3.0.0][v3.0.0] | 09/02/2017 |
@@ -7,6 +8,7 @@
 | [1.1.0][v1.1.0] | 03/02/2017 |
 | [1.0.0][v1.0.0] | 21/01/2017 |
 
+[v4.0.1]: https://github.com/swillis93/zebra/releases/tag/4.0.1
 [v4.0.0]: https://github.com/swillis93/zebra/releases/tag/4.0.0
 [v3.1.0]: https://github.com/swillis93/zebra/releases/tag/3.1.0
 [v3.0.0]: https://github.com/swillis93/zebra/releases/tag/3.0.0
