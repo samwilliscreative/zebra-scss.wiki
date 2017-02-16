@@ -8,7 +8,11 @@ Base columns follow a slightly simplified version of the BEM methodology, combin
 ```
 
 ## Key Information
+### Font Size
 Zebra utilizes the `font-size: 0;` [fix][font size fix] to remove whitespace between `inline-block` elements. This means that any elements within a `.row` will have no font size, unless you have declared your typography styles independently of the browser defaults.
+
+### Structure
+Structurally, columns should always be placed directly within rows, as this means that the `font-size: 0;` [fix][font size fix] will always be applied.
 
 [bem]: http://getbem.com/introduction
 [font size fix]: https://css-tricks.com/fighting-the-space-between-inline-block-elements/#article-header-id-3
