@@ -16,4 +16,4 @@ Structurally, columns should always be placed directly within rows, as this mean
 
 [bem]: http://getbem.com/introduction
 [font size fix]: https://css-tricks.com/fighting-the-space-between-inline-block-elements/#article-header-id-3
-[settings]: https://github.com/swillis93/zebra/wiki/Settings
+[settings]: https://github.com/swillis93/zebra-scss/wiki/Settings
