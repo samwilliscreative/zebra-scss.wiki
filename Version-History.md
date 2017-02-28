@@ -1,5 +1,6 @@
 | Version         | Release    |
 |-----------------|------------|
+| [5.1.0][v5.1.0] | 28/02/2017 |
 | [5.0.1][v5.0.1] | 25/02/2017 |
 | [5.0.0][v5.0.0] | 24/02/2017 |
 | [4.3.0][v4.3.0] | 17/02/2017 |
@@ -13,6 +14,7 @@
 | [1.1.0][v1.1.0] | 03/02/2017 |
 | [1.0.0][v1.0.0] | 21/01/2017 |
 
+[v5.1.0]: https://github.com/swillis93/zebra-scss/releases/tag/5.1.0
 [v5.0.1]: https://github.com/swillis93/zebra-scss/releases/tag/5.0.1
 [v5.0.0]: https://github.com/swillis93/zebra-scss/releases/tag/5.0.0
 [v4.3.0]: https://github.com/swillis93/zebra-scss/releases/tag/4.3.0
